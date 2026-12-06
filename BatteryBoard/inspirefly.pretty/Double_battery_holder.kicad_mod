@@ -1,0 +1,175 @@
+(footprint "Double_battery_holder"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -18.5 -19 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d72c4c16-12c6-4f20-beeb-eec07b58a03d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Double_battery_holder"
+		(at -13 19 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "1b399c9c-eca1-48ea-aae6-9c52195d1ad2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "33a1a287-192a-4381-8b77-2fd5cb2be8e2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bdd6ffd7-2ef7-414f-b99c-03f440a4c7ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -21.5 -17.275)
+		(end 21.5 17.275)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "12064d25-02b2-4b98-b5a2-2bd934bde2cb")
+	)
+	(fp_text user "-"
+		(at -15 -8.5 0)
+		(layer "F.SilkS")
+		(uuid "92b94430-c3b5-4f0c-9ec2-d4cb9b768fba")
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.5)
+			)
+		)
+	)
+	(fp_text user "-"
+		(at -14.5 8.385 0)
+		(layer "F.SilkS")
+		(uuid "491d16b0-6c83-4f8e-9bb7-8467dc955128")
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.5)
+			)
+		)
+	)
+	(fp_text user "+"
+		(at 14.5 -8.5 0)
+		(layer "F.SilkS")
+		(uuid "62ff8520-e864-48af-bf42-198b347d4c3f")
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.5)
+			)
+		)
+	)
+	(fp_text user "+"
+		(at 14.5 8 0)
+		(layer "F.SilkS")
+		(uuid "edc8e41b-7e9b-46c1-8dd8-97737a137c91")
+		(effects
+			(font
+				(size 4 4)
+				(thickness 0.5)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 19.58 -2.015)
+		(size 1.27 1.27)
+		(drill 1.27)
+		(layers "*.Cu" "*.Mask")
+		(uuid "30ee6517-f695-4595-8eb4-19332a4eb57d")
+	)
+	(pad "" np_thru_hole circle
+		(at 19.58 14.755)
+		(size 1.27 1.27)
+		(drill 1.27)
+		(layers "*.Cu" "*.Mask")
+		(uuid "5f677294-a294-42b4-b17f-523c06ab77a8")
+	)
+	(pad "N" thru_hole circle
+		(at -18.985 -8.385)
+		(size 2.205 2.205)
+		(drill 1.47)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "d772526d-9de3-4eab-8a19-3bc91efaad3c")
+	)
+	(pad "N" thru_hole circle
+		(at -18.985 8.385)
+		(size 2.205 2.205)
+		(drill 1.47)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "3c37e053-67c4-4b8f-9ab8-b9510d15a0b2")
+	)
+	(pad "P" thru_hole circle
+		(at 18.985 -8.385)
+		(size 2.205 2.205)
+		(drill 1.47)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "440c484b-ace7-472e-934d-9b23c3f7df7e")
+	)
+	(pad "P" thru_hole circle
+		(at 18.985 8.385)
+		(size 2.205 2.205)
+		(drill 1.47)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "7c67994b-2581-4d10-8600-1db2fa19782a")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/chalm/Downloads/DOUBLEBATTERYHOLDER 1 (1).STEP"
+		(offset
+			(xyz -646.2 1274 -855)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
