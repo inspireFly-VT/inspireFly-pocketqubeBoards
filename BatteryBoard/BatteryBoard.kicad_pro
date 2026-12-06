@@ -640,7 +640,7 @@
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
       "field_names": [],
-      "hop_over_size_choice": 2,
+      "hop_over_size_choice": 3,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
       "intersheets_ref_short": false,
@@ -681,7 +681,7 @@
         "uuid": "6b5bd430-8554-421d-a2d3-13f7e8cab430"
       }
     ],
-    "used_designators": "BT1,BT3,#PWR3,#PWR12-13,#PWR22,#PWR43,#PWR49-51,#PWR62,#PWR66,#PWR70,#PWR76,#PWR78,#PWR107,C4,C8-9,C26,C59,Q7,R1-2,R6-7,R33,R39,U1,U4-5",
+    "used_designators": "L1,L3,BT1,BT3,#PWR3,#PWR12-13,#PWR22,#PWR28-30,#PWR35,#PWR37-38,#PWR40,#PWR43,#PWR49-51,#PWR62,#PWR66,#PWR70,#PWR72-74,#PWR76-88,#PWR91-93,#PWR107,C4,C8-9,C18-19,C22,C24-26,C33-34,C46,C50,C52,C56-57,C59-70,Q6-10,R1-2,R6-7,R11-12,R22,R25,R31-34,R37,R39,U1,U4-6,TP3",
     "variants": []
   },
   "sheets": [
